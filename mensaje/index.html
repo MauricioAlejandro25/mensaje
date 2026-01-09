@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Isidora</title>
+
+<style>
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(180deg, #e6f2ff, #ffffff);
+    font-family: "Segoe UI", Arial, sans-serif;
+    overflow: hidden;
+}
+
+/* MENSAJE CENTRAL */
+.card {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255,255,255,0.95);
+    padding: 42px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.18);
+    max-width: 430px;
+    z-index: 10;
+}
+
+.card h1 {
+    color: #4a6fa5;
+    font-size: 34px;
+    margin-bottom: 14px;
+}
+
+.card p {
+    font-size: 18px;
+    color: #333;
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+/* AVES */
+.bird {
+    position: absolute;
+    opacity: 0.9;
+    animation: float 9s ease-in-out infinite;
+}
+
+.bird img {
+    width: 100%;
+    border-radius: 30px;
+    object-fit: cover;
+}
+
+/* POSICIONES Y TAMAÑOS */
+.b1 { width: 260px; top: 6%; left: 5%; }
+.b2 { width: 230px; top: 10%; right: 6%; animation-delay: 2s; }
+.b3 { width: 280px; bottom: 6%; left: 7%; animation-delay: 4s; }
+.b4 { width: 240px; bottom: 10%; right: 8%; animation-delay: 6s; }
+.b5 { width: 200px; top: 45%; left: 2%; animation-delay: 3s; }
+
+/* ANIMACIÓN SUAVE */
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-30px); }
+    100% { transform: translateY(0); }
+}
+</style>
+</head>
+
+<body>
+
+<!-- AVES REALES -->
+<div class="bird b1"><img src="img/bird1.jpg" alt="Ave"></div>
+<div class="bird b2"><img src="img/bird2.jpg" alt="Ave"></div>
+<div class="bird b3"><img src="img/bird3.jpg" alt="Ave"></div>
+<div class="bird b4"><img src="img/bird4.jpg" alt="Ave"></div>
+<div class="bird b5"><img src="img/bird5.jpg" alt="Ave"></div>
+
+<!-- MENSAJE -->
+<div class="card">
+    <h1>Isi</h1>
+    <p>Hoy tienes examen</p>
+    <p>Estoy seguro que te ira bien</p>
+    <p>Hoy termina tu primera semana de Preinternado. Sigue superandote cada dia, sigue volando como estas aves, incluso si faltan ganas, llegaras lejos✨</p>
+    <p>Eres una linda persona y gracias por abrir tu corazon conmigo , lo valoro mucho💙</p>
+</div>
+
+</body>
+</html>
